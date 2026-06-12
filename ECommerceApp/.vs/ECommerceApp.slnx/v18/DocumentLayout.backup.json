@@ -1,0 +1,167 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Xamontra\\Desktop\\EcommerceApp\\ECommerceApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2D249E62-13A4-4F2C-8725-B11BB33823DC}|..\\EcommerceApp.Tests\\EcommerceApp.Tests.csproj|c:\\users\\xamontra\\desktop\\ecommerceapp\\ecommerceapp.tests\\integrationtests\\checkoutintegrationtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D249E62-13A4-4F2C-8725-B11BB33823DC}|..\\EcommerceApp.Tests\\EcommerceApp.Tests.csproj|c:\\users\\xamontra\\desktop\\ecommerceapp\\ecommerceapp.tests\\unittests\\grayboxtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D249E62-13A4-4F2C-8725-B11BB33823DC}|..\\EcommerceApp.Tests\\EcommerceApp.Tests.csproj|c:\\users\\xamontra\\desktop\\ecommerceapp\\ecommerceapp.tests\\unittests\\blackboxtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D249E62-13A4-4F2C-8725-B11BB33823DC}|..\\EcommerceApp.Tests\\EcommerceApp.Tests.csproj|c:\\users\\xamontra\\desktop\\ecommerceapp\\ecommerceapp.tests\\unittests\\orderservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D249E62-13A4-4F2C-8725-B11BB33823DC}|..\\EcommerceApp.Tests\\EcommerceApp.Tests.csproj|c:\\users\\xamontra\\desktop\\ecommerceapp\\ecommerceapp.tests\\unittests\\carttests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D249E62-13A4-4F2C-8725-B11BB33823DC}|..\\EcommerceApp.Tests\\EcommerceApp.Tests.csproj|c:\\users\\xamontra\\desktop\\ecommerceapp\\ecommerceapp.tests\\unittests\\producttests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C50569AD-1E91-698F-4FF9-81C6C4B01E89}|ECommerceApp.csproj|c:\\users\\xamontra\\desktop\\ecommerceapp\\ecommerceapp\\core\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C50569AD-1E91-698F-4FF9-81C6C4B01E89}|ECommerceApp.csproj|solutionrelative:core\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C50569AD-1E91-698F-4FF9-81C6C4B01E89}|ECommerceApp.csproj|c:\\users\\xamontra\\desktop\\ecommerceapp\\ecommerceapp\\core\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C50569AD-1E91-698F-4FF9-81C6C4B01E89}|ECommerceApp.csproj|solutionrelative:core\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C50569AD-1E91-698F-4FF9-81C6C4B01E89}|ECommerceApp.csproj|c:\\users\\xamontra\\desktop\\ecommerceapp\\ecommerceapp\\core\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C50569AD-1E91-698F-4FF9-81C6C4B01E89}|ECommerceApp.csproj|solutionrelative:core\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CheckoutIntegrationTests.cs",
+              "DocumentMoniker": "C:\\Users\\Xamontra\\Desktop\\EcommerceApp\\EcommerceApp.Tests\\IntegrationTests\\CheckoutIntegrationTests.cs",
+              "RelativeDocumentMoniker": "..\\EcommerceApp.Tests\\IntegrationTests\\CheckoutIntegrationTests.cs",
+              "ToolTip": "C:\\Users\\Xamontra\\Desktop\\EcommerceApp\\EcommerceApp.Tests\\IntegrationTests\\CheckoutIntegrationTests.cs",
+              "RelativeToolTip": "..\\EcommerceApp.Tests\\IntegrationTests\\CheckoutIntegrationTests.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAADwv1IAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T18:06:11.307Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GrayBoxTests.cs",
+              "DocumentMoniker": "C:\\Users\\Xamontra\\Desktop\\EcommerceApp\\EcommerceApp.Tests\\UnitTests\\GrayBoxTests.cs",
+              "RelativeDocumentMoniker": "..\\EcommerceApp.Tests\\UnitTests\\GrayBoxTests.cs",
+              "ToolTip": "C:\\Users\\Xamontra\\Desktop\\EcommerceApp\\EcommerceApp.Tests\\UnitTests\\GrayBoxTests.cs",
+              "RelativeToolTip": "..\\EcommerceApp.Tests\\UnitTests\\GrayBoxTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T18:05:36.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BlackBoxTests.cs",
+              "DocumentMoniker": "C:\\Users\\Xamontra\\Desktop\\EcommerceApp\\EcommerceApp.Tests\\UnitTests\\BlackBoxTests.cs",
+              "RelativeDocumentMoniker": "..\\EcommerceApp.Tests\\UnitTests\\BlackBoxTests.cs",
+              "ToolTip": "C:\\Users\\Xamontra\\Desktop\\EcommerceApp\\EcommerceApp.Tests\\UnitTests\\BlackBoxTests.cs",
+              "RelativeToolTip": "..\\EcommerceApp.Tests\\UnitTests\\BlackBoxTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T18:04:59.862Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OrderServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\Xamontra\\Desktop\\EcommerceApp\\EcommerceApp.Tests\\UnitTests\\OrderServiceTests.cs",
+              "RelativeDocumentMoniker": "..\\EcommerceApp.Tests\\UnitTests\\OrderServiceTests.cs",
+              "ToolTip": "C:\\Users\\Xamontra\\Desktop\\EcommerceApp\\EcommerceApp.Tests\\UnitTests\\OrderServiceTests.cs",
+              "RelativeToolTip": "..\\EcommerceApp.Tests\\UnitTests\\OrderServiceTests.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAADwv2kAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T18:04:17.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CartTests.cs",
+              "DocumentMoniker": "C:\\Users\\Xamontra\\Desktop\\EcommerceApp\\EcommerceApp.Tests\\UnitTests\\CartTests.cs",
+              "RelativeDocumentMoniker": "..\\EcommerceApp.Tests\\UnitTests\\CartTests.cs",
+              "ToolTip": "C:\\Users\\Xamontra\\Desktop\\EcommerceApp\\EcommerceApp.Tests\\UnitTests\\CartTests.cs",
+              "RelativeToolTip": "..\\EcommerceApp.Tests\\UnitTests\\CartTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T18:03:47.683Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProductTests.cs",
+              "DocumentMoniker": "C:\\Users\\Xamontra\\Desktop\\EcommerceApp\\EcommerceApp.Tests\\UnitTests\\ProductTests.cs",
+              "RelativeDocumentMoniker": "..\\EcommerceApp.Tests\\UnitTests\\ProductTests.cs",
+              "ToolTip": "C:\\Users\\Xamontra\\Desktop\\EcommerceApp\\EcommerceApp.Tests\\UnitTests\\ProductTests.cs",
+              "RelativeToolTip": "..\\EcommerceApp.Tests\\UnitTests\\ProductTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T18:03:09.397Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "OrderService.cs",
+              "DocumentMoniker": "C:\\Users\\Xamontra\\Desktop\\EcommerceApp\\ECommerceApp\\Core\\OrderService.cs",
+              "RelativeDocumentMoniker": "Core\\OrderService.cs",
+              "ToolTip": "C:\\Users\\Xamontra\\Desktop\\EcommerceApp\\ECommerceApp\\Core\\OrderService.cs",
+              "RelativeToolTip": "Core\\OrderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T18:00:12.323Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Cart.cs",
+              "DocumentMoniker": "C:\\Users\\Xamontra\\Desktop\\EcommerceApp\\ECommerceApp\\Core\\Cart.cs",
+              "RelativeDocumentMoniker": "Core\\Cart.cs",
+              "ToolTip": "C:\\Users\\Xamontra\\Desktop\\EcommerceApp\\ECommerceApp\\Core\\Cart.cs",
+              "RelativeToolTip": "Core\\Cart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T17:59:52.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Xamontra\\Desktop\\EcommerceApp\\ECommerceApp\\Core\\Product.cs",
+              "RelativeDocumentMoniker": "Core\\Product.cs",
+              "ToolTip": "C:\\Users\\Xamontra\\Desktop\\EcommerceApp\\ECommerceApp\\Core\\Product.cs",
+              "RelativeToolTip": "Core\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T17:59:10.76Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
